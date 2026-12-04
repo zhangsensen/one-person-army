@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Runtime data & secrets
+code/tickets.db
+code/work/
+tickets.db
+work/
+.env
+*.log
+
+# OS
+.DS_Store
