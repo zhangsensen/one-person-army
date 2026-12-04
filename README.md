@@ -2,6 +2,8 @@
 
 # One-Person-Army（一人成军）
 
+**中文** | [English](./README_EN.md)
+
 **一个人怎么顶一支团队：312 行零依赖 Python 实现的个人 Agent 工单派单流水线**  
 *Turn your AI CLI (Claude Code / Codex) into a 24/7 asynchronous team with 312 lines of zero-dependency Python.*
 
@@ -11,6 +13,14 @@
 [![Inspired by Multica & Hermes](https://img.shields.io/badge/Inspired%20by-Multica%20%26%20Hermes-purple.svg)](#license--credits)
 
 </div>
+
+---
+
+## 核心一览（Visual Preview）
+
+| 4 个动作顶一支团队 | 四段式派单模板 | 4 条保命纪律 |
+| :---: | :---: | :---: |
+| <img src="./assets/card_01_architecture.png" width="260" /> | <img src="./assets/card_02_template.png" width="260" /> | <img src="./assets/card_03_rules.png" width="260" /> |
 
 ---
 
@@ -62,6 +72,7 @@
 
 ```text
 one-person-army/
+├── assets/              # 架构与模板视觉卡片
 ├── code/
 │   ├── config.py        # 配置（AI CLI 命令、超时上限、Telegram Token）
 │   ├── db.py            # SQLite 单表状态机（todo / running / done / failed）
@@ -74,6 +85,7 @@ one-person-army/
 │   └── ticket_template.md  # 四段式派单模板 & 角色定义 & 成本升级规则
 ├── guide/
 │   └── 一个人怎么顶一支团队.md  # 完整实践长文（为什么 / 怎么设计 / 怎么搭 / 六级演进 / 8个失败模式）
+├── README_EN.md         # English Documentation
 ├── LICENSE              # MIT
 └── .gitignore
 ```
