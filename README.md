@@ -20,7 +20,7 @@
 
 | 4 个动作顶一支团队 | 四段式派单模板 | 4 条保命纪律 |
 | :---: | :---: | :---: |
-| <img src="./assets/card_01_architecture.png" width="260" /> | <img src="./assets/card_02_template.png" width="260" /> | <img src="./assets/card_03_rules.png" width="260" /> |
+| <img src="./assets/bento_01_architecture.png" width="260" /> | <img src="./assets/bento_02_template.png" width="260" /> | <img src="./assets/bento_03_rules.png" width="260" /> |
 
 ---
 
