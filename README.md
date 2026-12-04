@@ -49,22 +49,10 @@
 
 ## 架构一览
 
-```text
-你发一句话（手机 Telegram / 终端）
-   │
-   ▼
-统一入口 ──→ 判断“会不会堵住当前对话？”
-   │              │
-   │  不会堵住 ───┘ 当场做完，直接回话
-   │
-   └─ 会堵住 ──→ dispatch.py 写入 SQLite 工单库
-                    │
-                    ▼
-                worker.py 拉起 AI CLI（Claude Code / Codex）异步执行 + 超时熔断
-                    │
-                    ▼
-                notify.py 带着“证据”主动推回手机（做完没 / 证据在哪 / 副作用）
-```
+<p align="center">
+  <img src="./assets/flow_01_chat_vs_ticket.png" width="49%" />
+  <img src="./assets/flow_02_pipeline_routing.png" width="49%" />
+</p>
 
 ---
 
